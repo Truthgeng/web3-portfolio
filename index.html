@@ -97,6 +97,17 @@ section.s{padding:104px 0 0}
 .link{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:15px;border-bottom:1.5px solid var(--ink);padding-bottom:2px;width:fit-content}
 .link:hover{color:var(--acc);border-color:var(--acc)}
 
+.evs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ev{border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;background:#fff;transition:box-shadow .3s,transform .3s}
+.ev:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(0,0,0,.3)}
+.pics{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:100%;gap:3px;height:280px;overflow:hidden;background:var(--soft)}
+.pics img{width:100%;height:100%;object-fit:cover}
+.pics.one{grid-template-columns:1fr}.pics.one img{object-fit:contain;background:#0d1730}
+.evb{padding:26px 28px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
+.evb .when{font-size:13.5px;font-weight:600;color:var(--acc)}
+.evb h3{font-size:22px}.evb p{color:var(--ink2);font-size:15.5px}
+.evb .nums{display:flex;gap:30px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.evb .nums b{display:block;font:600 22px "Inter Tight",Inter,sans-serif}.evb .nums span{font-size:13.5px;color:var(--mut)}
 /* services */
 .svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .sv{border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:border-color .25s,transform .25s,box-shadow .25s;background:#fff}
@@ -159,6 +170,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .role{grid-template-columns:1fr 1.2fr;gap:12px 28px}.role .when{grid-column:1/-1;padding:0}
   .case{grid-template-columns:1fr}
   .contact{grid-template-columns:1fr}
+  .evs{grid-template-columns:1fr}
+  .pics{height:230px}
   .nav a.l.x{display:none}
 }
 @media (max-width:720px){
@@ -188,7 +201,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <a class="l" href="#experience">Experience</a>
   <a class="l x" href="#services">Services</a>
   <a class="l" href="#content">Content</a>
-  <a class="l x" href="#builds">Builds</a>
+  <a class="l x" href="#events">Events</a>
   <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">DM on X</a>
 </div></header>
 
@@ -198,7 +211,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="rv">
       <span class="avail"><i></i>Open to new projects</span>
       <h1>Web3 community strategist. I build communities that stay active.</h1>
-      <p class="lead">I plan and run communities, campaigns and events for Web3 teams, and I make the content that helps people understand the product. Based in Africa, working with teams anywhere.</p>
+      <p class="lead">I plan and run communities, campaigns and events for Web3 teams, speak at meetups, and I make the content that helps people understand the product. Based in Africa, working with teams anywhere.</p>
       <div class="cta">
         <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">Work with me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
         <a class="btn s" href="#experience">See my experience</a>
@@ -211,10 +224,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <div class="stats rv">
-    <div class="stat"><b data-n="4">0</b><span>Web3 teams I have worked with on community and growth</span></div>
-    <div class="stat"><b data-n="8.9" data-s="K">0</b><span>views on the Sign Nigeria event post</span></div>
+    <div class="stat"><b data-n="3">0</b><span>community events I organised, hosted or spoke at</span></div>
+    <div class="stat"><b data-n="16" data-s="K">0</b><span>views on the tournament I hosted for InsideTheHive</span></div>
     <div class="stat"><b data-n="6.5" data-s="K">0</b><span>followers on X</span></div>
-    <div class="stat"><b data-n="38.4" data-s="K">0</b><span>views on the content I made for projects</span></div>
+    <div class="stat"><b data-n="29.8" data-s="K">0</b><span>views on my motion videos alone</span></div>
   </div>
 
   <section class="s" id="experience">
@@ -228,7 +241,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="role rv">
         <div class="when">2026 to now</div>
         <div><h3>Social Media Manager</h3><div class="org">InsideTheHive (@InsideDHive)</div><span class="tag now">Current</span></div>
-        <ul><li>Run the brand's X account and daily content.</li><li>Covered Token2049 Singapore for the community.</li><li>Ran an eFootball tournament with 32 players, including Nigeria's EAFCON representative.</li></ul>
+        <ul><li>Run the brand's X account and daily content.</li><li>Covered Token2049 Singapore for the community.</li><li>Hosted TheHive Gaming Guild eFootball tournament, sponsored by RedotsClub, with 32 players.</li></ul>
       </div>
       <div class="role rv">
         <div class="when">2024 to 2025</div>
@@ -262,6 +275,32 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     </div>
   </section>
 
+  <section class="s" id="events">
+    <div class="sh rv"><div><span class="lbl">Events</span><h2>On stage and in the room</h2></div><p>Community is built in person too. Here is where I spoke and what I hosted.</p></div>
+    <div class="evs">
+      <article class="ev rv">
+        <div class="pics"><img src="img/bob-room.webp" alt="The audience at the BOB Hybrid and Chill Meetup" loading="lazy"><img src="img/bob-group.webp" alt="The BOB Nigeria team at the meetup" loading="lazy"></div>
+        <div class="evb">
+          <span class="when">Speaker · Owerri · March 2026</span>
+          <h3>BOB Hybrid and Chill Meetup</h3>
+          <p>I spoke on wallet risks and security at BOB Nigeria's meetup, hosted by @GlobalSoma_. After being drained onchain more than once myself, I walked people through the small mistakes that cost the most.</p>
+          <div class="nums"><div><b>1,460</b><span>views on my recap</span></div><div><b>95</b><span>likes</span></div></div>
+          <a class="link" href="https://x.com/heistruthX/status/2035969913446101361" target="_blank" rel="noopener">See the recap on X</a>
+        </div>
+      </article>
+      <article class="ev rv">
+        <div class="pics one"><img src="img/tourn.webp" alt="TheHive Gaming Guild eFootball tournament winner card" loading="lazy"></div>
+        <div class="evb">
+          <span class="when">Host · InsideTheHive · October 2026</span>
+          <h3>TheHive Gaming Guild eFootball tournament</h3>
+          <p>An inter-community tournament I hosted for InsideTheHive, sponsored by RedotsClub. 32 players across 4 groups, 8 finalists and one champion, with Nigeria's E-AFCON representative stepping in.</p>
+          <div class="nums"><div><b>16K</b><span>views on the announcement</span></div><div><b>32</b><span>players</span></div></div>
+          <a class="link" href="https://x.com/InsideDHive/status/2105257163614503351" target="_blank" rel="noopener">See the announcement on X</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="s" id="services">
     <div class="sh rv"><div><span class="lbl">Services</span><h2>How I can help your project</h2></div><p>Pick one or combine them. I start by looking at where your community is today, then match the work to it.</p></div>
     <div class="svc">
@@ -273,8 +312,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <section class="s" id="content">
-    <div class="sh rv"><div><span class="lbl">Content</span><h2>Content I make for projects</h2></div><p>Part of growing a community is helping people understand what they are joining. I write, voice and animate these myself.</p></div>
-    <div class="mtop rv"><b data-n="38389">0</b><span>total views across 16 videos on X</span></div>
+    <div class="sh rv"><div><span class="lbl">Content</span><h2>Content I make for projects</h2></div><p>Part of growing a community is helping people understand what they are joining. I write, voice and animate these myself for projects.</p></div>
+    <div class="mtop rv"><b data-n="29753">0</b><span>total views across these 11 motion videos on X. This number counts my motion videos only.</span></div>
     <div class="grid" id="g1"></div>
     <div class="more-wrap" id="more"><div><div class="grid" id="g2"></div>
       <p class="mut" style="margin-top:28px;font-size:15px">Also made, not posted yet: Tippikl explainer, Monica, Vega and a Netflix spec piece.</p></div></div>
@@ -282,14 +321,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <section class="s" id="builds">
-    <div class="sh rv"><div><span class="lbl">Builds</span><h2>Tools I built for communities</h2></div><p>Most of these came from problems I saw while running communities. I build them with Claude as my coding partner.</p></div>
+    <div class="sh rv"><div><span class="lbl">Hackathon builds</span><h2>Tools I built at hackathons</h2></div><p>I built each of these for a hackathon, mostly around problems I saw while running communities. I build with Claude as my coding partner.</p></div>
     <div class="builds">
-      <div class="bd rv"><h3>Ratcatcher</h3><span class="ch">Nous Research hackathon</span><p>A Hermes agent plugin that removes scam messages from Telegram groups while the mods are offline.</p></div>
-      <div class="bd rv"><h3>Traction Check</h3><span class="ch">Celo</span><p>Checks if a project's hype is real or farmed, from its X mentions and onchain activity.</p></div>
-      <div class="bd rv"><h3>KOL Escrow</h3><span class="ch">NEAR</span><p>Holds a campaign budget and pays the KOL only when the post is delivered and stays up.</p></div>
-      <div class="bd rv"><h3>Yeti Scout</h3><span class="ch">Sui</span><p>Scores a Sui token out of 100 from real swaps and real conversation.</p></div>
-      <div class="bd rv"><h3>Sonar</h3><span class="ch">Telegram bot</span><p>Alerts a chat when new Polymarket and Opinion markets go live.</p></div>
-      <div class="bd rv"><h3>Last Light</h3><span class="ch">QoreChain</span><p>A crypto inheritance vault, so your keys reach the right person if you are gone.</p></div>
+      <div class="bd rv"><h3>Ratcatcher</h3><span class="ch">Nous Research Hermes hackathon</span><p>A Hermes agent plugin that removes scam messages from Telegram groups while the mods are offline.</p></div>
+      <div class="bd rv"><h3>Traction Check</h3><span class="ch">Celo Agents on Open Rails</span><p>Checks if a project's hype is real or farmed, from its X mentions and onchain activity.</p></div>
+      <div class="bd rv"><h3>KOL Escrow</h3><span class="ch">NEAR hackathon</span><p>Holds a campaign budget and pays the KOL only when the post is delivered and stays up.</p></div>
+      <div class="bd rv"><h3>Yeti Scout</h3><span class="ch">CLAY Hackathon III, Sui</span><p>Scores a Sui token out of 100 from real swaps and real conversation.</p></div>
+      <div class="bd rv"><h3>Vex</h3><span class="ch">Celo Agents Open for Business</span><p>An agent entry built on Celo for Loops House's Agents Open for Business hackathon.</p></div>
+      <div class="bd rv"><h3>Last Light</h3><span class="ch">QoreChain Build Before Q-Day</span><p>A crypto inheritance vault, so your keys reach the right person if you are gone.</p></div>
     </div>
   </section>
 
@@ -309,20 +348,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 const W = [
  ['velo','2110376044419031508','Velo x Zebec Cards','Paid partnership',6798],
  ['spenda','2112410118013034537','Spenda 2.0','Spenda',4534],
- ['ratcatcher','2119656226984186025','Ratcatcher launch film','Nous Research',3978],
- ['stark-quote','2115435920828563699','Starknet quantum series','Starknet, 5 parts',5729],
+ ['stark-quote','2115435920828563699','Starknet quantum series','Starknet, 5 parts',5729],,
  ['claude-fold','2120879650771804236','A random fold','Self-initiated',2374],
  ['dope','2116137618635366888','DOPE affiliate program','DOPE contest',1709],
  ['gta','2121968547152982031','Palm Haven, a GTA-style film','Self-initiated',1678],
- ['primus','2113133496336060786','Primus','Creator campaign',1633],
- ['kol','2120018615541907615','KOL Escrow','NEAR hackathon',1552],
+ ['primus','2113133496336060786','Primus','Creator campaign',1633],,
  ['tori','2112171012024307750','Tori Finance','Affiliate',1482],
- ['cliprally','2114319060611506669','ClipRally outro','Outro contest',1335],
- ['traction','2117119518195462274','Traction Check','Celo hackathon',1324],
+ ['cliprally','2114319060611506669','ClipRally outro','Outro contest',1335],,
  ['outlaw','2122369648205443171','Outlaw GT teardown','Self-initiated',1276],
- ['opus','2107414380078153920','Claude Opus 5.5 intro','Spec',1205],
- ['lastlight','2122555328923636058','Last Light','QoreChain',1104],
- ['yeti','2123642492952420778','Yeti Scout','CLAY Hackathon III',678]
+ ['opus','2107414380078153920','Claude Opus 5.5 intro','Spec',1205]
 ];
 const card = ([k, id, t, m, v]) => `<a class="mc rv" href="https://x.com/heistruthX/status/${id}" target="_blank" rel="noopener">
   <div class="th"><img src="img/${k}.webp" alt="${t}" loading="lazy"><span class="pl"><i></i></span></div>
