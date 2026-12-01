@@ -116,7 +116,9 @@ section.s{padding:104px 0 0}
 .sv .ic{width:42px;height:42px;border-radius:11px;background:var(--soft);display:grid;place-items:center;margin-bottom:18px}
 .sv .ic svg{width:22px;height:22px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .sv h3{font-size:19px;margin-bottom:8px}
-.sv p{color:var(--ink2);font-size:15px}
+.sv{display:flex;flex-direction:column}.sv p{color:var(--ink2);font-size:15px;flex:1}
+.sv .ask{margin-top:18px;font-size:14.5px;font-weight:500;color:var(--acc);width:fit-content;border-bottom:1.5px solid transparent;transition:border-color .2s}.sv .ask:hover{border-color:var(--acc)}
+.pknote{margin-top:22px;color:var(--ink2);font-size:15.5px}
 
 /* motion */
 .mtop{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
@@ -201,7 +203,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <header class="top"><div class="wrap nav">
   <a class="brand" href="#top"><i></i>Truth</a>
   <a class="l" href="#experience">Experience</a>
-  <a class="l x" href="#services">Services</a>
+  <a class="l x" href="#services">Packages</a>
   <a class="l" href="#content">Content</a>
   <a class="l x" href="#events">Events</a>
   <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">DM on X</a>
@@ -226,10 +228,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <div class="stats rv">
-    <div class="stat"><b data-n="4">0</b><span>community events I organised, hosted or spoke at</span></div>
-    <div class="stat"><b data-n="16" data-s="K">0</b><span>views on the tournament I hosted for InsideTheHive</span></div>
-    <div class="stat"><b data-n="6.5" data-s="K">0</b><span>followers on X</span></div>
-    <div class="stat"><b data-n="29.8" data-s="K">0</b><span>views on my motion videos alone</span></div>
+    <div class="stat"><b data-n="20" data-s="+">0</b><span>Web3 projects I have worked with, across niches</span></div>
+    <div class="stat"><b data-n="10" data-s="+">0</b><span>ecosystem wins in campaigns and contests</span></div>
+    <div class="stat"><b data-n="200" data-p="$">0</b><span>hackathon win</span></div>
+    <div class="stat"><b data-n="23.2" data-s="K">0</b><span>views on the motion videos I made for projects</span></div>
   </div>
 
   <section class="s" id="experience">
@@ -314,21 +316,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <section class="s" id="services">
-    <div class="sh rv"><div><span class="lbl">Services</span><h2>How I can help your project</h2></div><p>Pick one or combine them. I start by looking at where your community is today, then match the work to it.</p></div>
+    <div class="sh rv"><div><span class="lbl">Packages</span><h2>Pick the work you need</h2></div><p>Choose one service, or put a few together into a monthly package for your project. DM me for pricing.</p></div>
     <div class="svc">
-      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 19c.7-3.4 3.1-5 6-5s5.3 1.6 6 5M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.4 0 4.3 1.3 5 4"/></svg></div><h3>Community</h3><p>Set up and run a community that stays active, online and at events.</p></div>
-      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg></div><h3>Campaign activations</h3><p>Creator bounties, quests and contests that bring real users in.</p></div>
-      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h3>Organic replies</h3><p>Real replies from verified creators, so your posts get real conversation.</p></div>
-      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5l4 2.5-4 2.5z"/></svg></div><h3>Content and motion</h3><p>Explainer videos in your brand's colours that make the product easy to get.</p></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 19c.7-3.4 3.1-5 6-5s5.3 1.6 6 5M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.4 0 4.3 1.3 5 4"/></svg></div><h3>Community</h3><p>Set up and run your Discord or Telegram: structure, roles, mods, X Spaces, AMAs and community events.</p><a class="ask" href="https://x.com/heistruthX" target="_blank" rel="noopener">Ask about this</a></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg></div><h3>Campaign activations</h3><p>Creator bounties, quests, contests and tournaments that bring real users in.</p><a class="ask" href="https://x.com/heistruthX" target="_blank" rel="noopener">Ask about this</a></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h3>Organic replies</h3><p>Real replies from verified creators, so your posts get real conversation.</p><a class="ask" href="https://x.com/heistruthX" target="_blank" rel="noopener">Ask about this</a></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5l4 2.5-4 2.5z"/></svg></div><h3>Motion design</h3><p>Explainer and launch videos in your brand's colours that make the product easy to get.</p><a class="ask" href="https://x.com/heistruthX" target="_blank" rel="noopener">Ask about this</a></div>
     </div>
+    <p class="pknote rv">Need more than one? Tell me which ones and I'll put them together into one monthly package for you.</p>
   </section>
 
   <section class="s" id="content">
     <div class="sh rv"><div><span class="lbl">Content</span><h2>Content I make for projects</h2></div><p>Part of growing a community is helping people understand what they are joining. I write, voice and animate these myself for projects.</p></div>
-    <div class="mtop rv"><b data-n="29753">0</b><span>total views across these 11 motion videos on X. This number counts my motion videos only.</span></div>
+    <div class="mtop rv"><b data-n="23220">0</b><span>total views across these 7 motion videos made for projects. This number counts my motion videos only.</span></div>
     <div class="grid" id="g1"></div>
     <div class="more-wrap" id="more"><div><div class="grid" id="g2"></div>
-      <p class="mut" style="margin-top:28px;font-size:15px">Also made, not posted yet: Tippikl explainer, Monica, Vega and a Netflix spec piece.</p></div></div>
+      <p class="mut" style="margin-top:28px;font-size:15px">Also made, not posted yet: a Tippikl explainer and pieces for Monica and Vega.</p></div></div>
     <div class="seemore"><button class="btn s" id="seeMore" type="button" aria-expanded="false" aria-controls="more"><span>See more work</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6l4 4 4-4"/></svg></button></div>
   </section>
 
@@ -345,9 +348,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <section class="contact rv" id="contact">
-    <div><h2>Let's grow your community.</h2><p>Tell me what you are building and where your community is today. The fastest way to reach me is a DM on X.</p></div>
+    <div><h2>Let's grow your community.</h2><p>Tell me what you are building and where your community is today. DM me on X or Telegram.</p></div>
     <div class="acts">
       <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">DM @heistruthX</a>
+      <a class="btn s" href="https://t.me/heistruthX" target="_blank" rel="noopener">Telegram @heistruthX</a>
       <a class="btn s" href="https://www.youtube.com/@heistruthxx" target="_blank" rel="noopener">YouTube</a>
     </div>
   </section>
@@ -360,15 +364,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 const W = [
  ['velo','2110376044419031508','Velo x Zebec Cards','Paid partnership',6798],
  ['spenda','2112410118013034537','Spenda 2.0','Spenda',4534],
- ['stark-quote','2115435920828563699','Starknet quantum series','Starknet, 5 parts',5729],,
- ['claude-fold','2120879650771804236','A random fold','Self-initiated',2374],
+ ['stark-quote','2115435920828563699','Starknet quantum series','Starknet, 5 parts',5729],
  ['dope','2116137618635366888','DOPE affiliate program','DOPE contest',1709],
- ['gta','2121968547152982031','Palm Haven, a GTA-style film','Self-initiated',1678],
- ['primus','2113133496336060786','Primus','Creator campaign',1633],,
+ ['primus','2113133496336060786','Primus','Creator campaign',1633],
  ['tori','2112171012024307750','Tori Finance','Affiliate',1482],
- ['cliprally','2114319060611506669','ClipRally outro','Outro contest',1335],,
- ['outlaw','2122369648205443171','Outlaw GT teardown','Self-initiated',1276],
- ['opus','2107414380078153920','Claude Opus 5.5 intro','Spec',1205]
+ ['cliprally','2114319060611506669','ClipRally outro','Outro contest',1335]
 ];
 const card = ([k, id, t, m, v]) => `<a class="mc rv" href="https://x.com/heistruthX/status/${id}" target="_blank" rel="noopener">
   <div class="th"><img src="img/${k}.webp" alt="${t}" loading="lazy"><span class="pl"><i></i></span></div>
@@ -376,7 +376,7 @@ const card = ([k, id, t, m, v]) => `<a class="mc rv" href="https://x.com/heistru
 document.getElementById('g1').innerHTML = W.slice(0, 3).map(card).join('');
 document.getElementById('g2').innerHTML = W.slice(3).map(card).join('');
 
-const fmt = (el, x) => { const s = el.dataset.s || '', n = +el.dataset.n; el.textContent = (n % 1 ? x.toFixed(1) : Math.round(x).toLocaleString('en-US')) + s; };
+const fmt = (el, x) => { const s = el.dataset.s || '', p = el.dataset.p || '', n = +el.dataset.n; el.textContent = p + (n % 1 ? x.toFixed(1) : Math.round(x).toLocaleString('en-US')) + s; };
 const count = el => { const n = +el.dataset.n, t0 = performance.now(), d = 1300;
   const step = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); fmt(el, n * e); if (p < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step); };
