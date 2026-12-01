@@ -102,6 +102,7 @@ section.s{padding:104px 0 0}
 .ev:hover{transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(0,0,0,.3)}
 .pics{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:100%;gap:3px;height:280px;overflow:hidden;background:var(--soft)}
 .pics img{width:100%;height:100%;object-fit:cover}
+.ev.wide{grid-column:1/-1;flex-direction:row}.ev.wide .pics{width:52%;height:auto;min-height:330px;flex:none;display:block;position:relative}.ev.wide .pics img{position:absolute;inset:0}.ev.wide .evb{padding:34px 36px}.pics.one.cod img{object-fit:cover;background:#f26b2b}
 .pics.one{grid-template-columns:1fr}.pics.one img{object-fit:contain;background:#0d1730}
 .evb{padding:26px 28px 28px;display:flex;flex-direction:column;gap:12px;flex:1}
 .evb .when{font-size:13.5px;font-weight:600;color:var(--acc)}
@@ -171,6 +172,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .case{grid-template-columns:1fr}
   .contact{grid-template-columns:1fr}
   .evs{grid-template-columns:1fr}
+  .ev.wide{flex-direction:column}.ev.wide .pics{width:100%;min-height:0;height:230px}.ev.wide .evb{padding:26px 28px 28px}
   .pics{height:230px}
   .nav a.l.x{display:none}
 }
@@ -224,7 +226,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <div class="stats rv">
-    <div class="stat"><b data-n="3">0</b><span>community events I organised, hosted or spoke at</span></div>
+    <div class="stat"><b data-n="4">0</b><span>community events I organised, hosted or spoke at</span></div>
     <div class="stat"><b data-n="16" data-s="K">0</b><span>views on the tournament I hosted for InsideTheHive</span></div>
     <div class="stat"><b data-n="6.5" data-s="K">0</b><span>followers on X</span></div>
     <div class="stat"><b data-n="29.8" data-s="K">0</b><span>views on my motion videos alone</span></div>
@@ -246,7 +248,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       <div class="role rv">
         <div class="when">2024 to 2025</div>
         <div><h3>Head of Community, Sign Nigeria</h3><div class="org">Sign / EthSign</div></div>
-        <ul><li>Built and led the Sign community in Nigeria.</li><li>Ran Orange Hour, SignAcademyHQ and Sign Got Talent.</li><li>Co-organised the first Sign event in Nigeria, in Owerri.</li></ul>
+        <ul><li>Built and led the Sign community in Nigeria.</li><li>Ran Orange Hour, SignAcademyHQ and Sign Got Talent.</li><li>Co-organised the first Sign event in Nigeria, in Owerri.</li><li>Hosted the first inter-community tournament between Sign and Gauge, with 100 players.</li></ul>
       </div>
       <div class="role rv">
         <div class="when">2024 to 2025</div>
@@ -276,8 +278,18 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </section>
 
   <section class="s" id="events">
-    <div class="sh rv"><div><span class="lbl">Events</span><h2>On stage and in the room</h2></div><p>Community is built in person too. Here is where I spoke and what I hosted.</p></div>
+    <div class="sh rv"><div><span class="lbl">Events</span><h2>On stage and in the room</h2></div><p>Community is built in person too. Here is what I hosted and where I spoke.</p></div>
     <div class="evs">
+      <article class="ev wide rv">
+        <div class="pics one cod"><img src="img/cod.webp" alt="Gauge x Sign Call of Duty tournament poster" loading="lazy"></div>
+        <div class="evb">
+          <span class="when">Host · Sign x Gauge · August 2025</span>
+          <h3>The first inter-community tournament between Sign and Gauge</h3>
+          <p>I set up and hosted a Call of Duty Mobile battle royale between the Sign and Gauge communities, with Sign Gamers, the official gaming community of the Sign ecosystem. It was 50 vs 50, with 100 players and a $200 prize pool. I filled all 50 Sign spots and hosted the live Space for the match.</p>
+          <div class="nums"><div><b>5,999</b><span>views on the announcement</span></div><div><b>100</b><span>players</span></div><div><b>955</b><span>tuned in to my live Space</span></div></div>
+          <a class="link" href="https://x.com/heistruthX/status/1958120376359100858" target="_blank" rel="noopener">See the announcement on X</a>
+        </div>
+      </article>
       <article class="ev rv">
         <div class="pics"><img src="img/bob-room.webp" alt="The audience at the BOB Hybrid and Chill Meetup" loading="lazy"><img src="img/bob-group.webp" alt="The BOB Nigeria team at the meetup" loading="lazy"></div>
         <div class="evb">
@@ -293,7 +305,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
         <div class="evb">
           <span class="when">Host · InsideTheHive · October 2026</span>
           <h3>TheHive Gaming Guild eFootball tournament</h3>
-          <p>An inter-community tournament I hosted for InsideTheHive, sponsored by RedotsClub. 32 players across 4 groups, 8 finalists and one champion, with Nigeria's E-AFCON representative stepping in.</p>
+          <p>A tournament I ran for the InsideTheHive community, sponsored by RedotsClub. 32 players across 4 groups, 8 finalists and one champion, with Nigeria's E-AFCON representative stepping in.</p>
           <div class="nums"><div><b>16K</b><span>views on the announcement</span></div><div><b>32</b><span>players</span></div></div>
           <a class="link" href="https://x.com/InsideDHive/status/2105257163614503351" target="_blank" rel="noopener">See the announcement on X</a>
         </div>
