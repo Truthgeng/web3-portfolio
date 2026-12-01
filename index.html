@@ -3,457 +3,363 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Truth · Community, growth and motion for Web3</title>
-<meta name="description" content="Truth. Web3 community strategist, growth lead and motion designer based in Africa.">
+<title>Truth · Web3 community strategist</title>
+<meta name="description" content="Truth. Web3 community strategist. I build communities that stay active and run campaigns that bring real users in.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#07070a; --panel:rgba(255,255,255,.035); --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.14);
-  --tx:#f2efe9; --mut:#9a968f; --dim:#5f5c57;
-  --ember:#ff5a36; --amber:#ffb067; --grad:linear-gradient(120deg,#ff5a36,#ffb067);
-  --r:20px; --max:1240px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/*
+VOICE: calm, confident, plain. A strategist's resume site, not a showreel.
+IDEA: a well-run community board: people first, proof next to every claim.
+PICTURE: the real Sign Owerri event photo in the hero, framed like a print.
+COLOUR and TYPE: white ground, near-black ink, one ember accent from his brand. Inter Tight headings, Inter body.
+LAYOUT: single 1160px column, generous rhythm, sections in the order a program reviewer reads: who, proof, roles, services, content, builds, contact.
+*/
+:root{--bg:#fff;--soft:#f6f5f2;--ink:#121212;--ink2:#45443f;--mut:#76746d;--line:#e8e6e1;--acc:#e2461f;--acc2:#ff7a45;--max:1160px;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--ink);font:400 16.5px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.022em;line-height:1.08;text-wrap:balance;font-weight:600}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
-h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.025em;line-height:1.02}
-.mono{font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--mut)}
-section{scroll-margin-top:90px}
-
-/* glow + grain */
-.glow{position:fixed;inset:-20vh -20vw auto auto;width:70vw;height:70vw;max-width:980px;max-height:980px;border-radius:50%;
-  background:radial-gradient(circle,rgba(255,90,54,.22),rgba(255,176,103,.06) 45%,transparent 70%);filter:blur(60px);pointer-events:none;z-index:0;animation:drift 22s ease-in-out infinite alternate}
-@keyframes drift{to{transform:translate(-12vw,18vh) scale(1.1)}}
-.grain{position:fixed;inset:0;pointer-events:none;z-index:1;opacity:.07;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-main,nav,footer{position:relative;z-index:2}
+.lbl{font-size:13.5px;font-weight:600;color:var(--acc);margin-bottom:14px;display:block}
+.mut{color:var(--mut)}
 
 /* nav */
-nav{position:fixed;top:14px;left:0;right:0;z-index:50}
-.nav{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;max-width:var(--max);margin:0 auto;padding:8px 8px 8px 18px;
-  background:rgba(12,12,16,.62);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:999px;width:calc(100% - 40px)}
-.logo{flex:none;display:flex;align-items:center;gap:10px;font:600 16px "Inter Tight",Inter,system-ui,sans-serif;white-space:nowrap;margin-right:auto}
-.logo i{width:9px;height:9px;border-radius:50%;background:var(--grad);box-shadow:0 0 14px var(--ember)}
-.nav a.l{white-space:nowrap;padding:8px 14px;border-radius:999px;color:var(--mut);font-size:14.5px;transition:.2s}
-.nav a.l:hover{color:var(--tx);background:rgba(255,255,255,.05)}
-.btn{flex:none;white-space:nowrap;display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:999px;font:500 14.5px Inter,system-ui,sans-serif;transition:.25s}
-.btn.p{background:var(--tx);color:#0b0b0d}
-.btn.p:hover{background:#fff;transform:translateY(-1px)}
-.btn.g{border:1px solid var(--line2);color:var(--tx)}
-.btn.g:hover{background:rgba(255,255,255,.06)}
+header.top{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.82);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
+header.top.scrolled{border-color:var(--line)}
+.nav{display:flex;align-items:center;gap:6px;height:68px;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:10px;font:600 17px "Inter Tight",Inter,sans-serif;margin-right:auto;white-space:nowrap;flex:none}
+.brand i{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--acc),var(--acc2))}
+.nav a.l{position:relative;padding:8px 13px;font-size:15px;color:var(--ink2);white-space:nowrap;transition:color .2s}
+.nav a.l:after{content:"";position:absolute;left:13px;right:13px;bottom:4px;height:1.5px;background:var(--ink);transform:scaleX(0);transform-origin:left;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.nav a.l:hover{color:var(--ink)}.nav a.l:hover:after,.nav a.l.on:after{transform:scaleX(1)}
+.btn{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;flex:none;padding:12px 20px;border-radius:10px;font:500 15px Inter,sans-serif;transition:transform .2s,background .2s,box-shadow .2s;cursor:pointer;border:0}
+.btn.p{background:var(--ink);color:#fff}
+.btn.p:hover{transform:translateY(-1px);box-shadow:0 8px 22px -10px rgba(0,0,0,.45)}
+.btn.s{background:var(--soft);color:var(--ink);border:1px solid var(--line)}
+.btn.s:hover{background:#efede8}
+.btn svg{width:16px;height:16px;transition:transform .2s}.btn:hover svg{transform:translateX(3px)}
 
 /* hero */
-.hero{min-height:100vh;min-height:100svh;display:grid;grid-template-rows:1fr auto;padding-top:110px}
-.hero-txt{align-self:center;max-width:1040px}
-.hero h1{font-size:clamp(42px,6.2vw,86px);font-weight:600}
-.hero p.sub{margin-top:26px;max-width:560px;color:var(--mut);font-size:clamp(16px,1.5vw,19px)}
-.cta{display:flex;gap:10px;margin-top:34px;flex-wrap:wrap}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:44px}
-.facts span{display:flex;align-items:center;gap:9px}
-.facts b{font:600 15px "Inter Tight",Inter,system-ui,sans-serif;color:var(--tx)}
-.stage{position:relative;height:200px;margin-top:28px;border-top:1px solid var(--line)}
-#net{position:absolute;inset:0;width:100%;height:100%}
-.stage .cap{position:absolute;right:0;bottom:14px}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:72px 0 80px}
+.hero h1{font-size:clamp(40px,5.2vw,64px)}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--ink2);margin-top:22px;max-width:520px}
+.cta{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}
+.avail{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--ink2);margin-bottom:22px;padding:6px 12px 6px 10px;border:1px solid var(--line);border-radius:99px}
+.avail i{width:8px;height:8px;border-radius:50%;background:#1fa35a;box-shadow:0 0 0 0 rgba(31,163,90,.5);animation:ping 2.2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 7px rgba(31,163,90,0)}100%{box-shadow:0 0 0 0 rgba(31,163,90,0)}}
+.photo{position:relative}
+.photo figure{border-radius:18px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(20,20,20,.35);transform:rotate(1.2deg);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.photo:hover figure{transform:rotate(0)}
+.photo img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.photo figcaption{position:absolute;left:-18px;bottom:26px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 16px;box-shadow:0 14px 30px -18px rgba(0,0,0,.3);font-size:14px;line-height:1.4;max-width:250px}
+.photo figcaption b{display:block;font-weight:600;color:var(--ink)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:28px 24px 26px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font:600 clamp(30px,3.4vw,42px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:14.5px;color:var(--mut);line-height:1.4}
 
 /* sections */
-.sec{padding-top:120px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:40px;flex-wrap:wrap}
-.head h2{font-size:clamp(34px,4.6vw,60px);font-weight:600;max-width:720px}
-.head p{color:var(--mut);max-width:460px}
-.total{text-align:right}.total b{display:block;font:600 clamp(44px,6vw,76px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.total span{color:var(--mut);font-size:14.5px}
-@media(max-width:760px){.total{text-align:left}}
+section.s{padding:104px 0 0}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:44px}
+.sh h2{font-size:clamp(30px,3.6vw,44px)}
+.sh p{color:var(--ink2);max-width:480px;justify-self:end}
 
-.glass{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+/* experience */
+.exp{border-top:1px solid var(--line)}
+.role{display:grid;grid-template-columns:200px 1fr 1.1fr;gap:32px;padding:30px 0;border-bottom:1px solid var(--line);transition:background .25s}
+.role .when{font-size:14.5px;color:var(--mut);padding-top:3px}
+.role h3{font-size:21px}
+.role .org{color:var(--ink2);font-size:15px;margin-top:4px}
+.role ul{list-style:none;display:grid;gap:8px;color:var(--ink2);font-size:15.5px}
+.role li{padding-left:18px;position:relative}
+.role li:before{content:"";position:absolute;left:0;top:.72em;width:7px;height:1.5px;background:var(--acc)}
+.tag{display:inline-block;font-size:12.5px;font-weight:500;padding:3px 9px;border-radius:99px;background:var(--soft);color:var(--ink2);margin-top:10px}
+.tag.now{background:#e9f7ef;color:#137a42}
 
-/* work grid */
-.work{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
-.card{position:relative;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
-.card:hover{border-color:var(--line2);transform:translateY(-3px)}
-.shot{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111}
-.shot img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
-.card:hover .shot img{transform:scale(1.04)}
-.play{position:absolute;left:16px;bottom:16px;display:flex;align-items:center;gap:8px;padding:7px 13px 7px 9px;border-radius:999px;
-  background:rgba(8,8,10,.6);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.12);font-size:13px}
-.play i{width:20px;height:20px;border-radius:50%;background:var(--tx);display:grid;place-items:center}
-.play i:after{content:"";border-left:7px solid #0b0b0d;border-top:4.5px solid transparent;border-bottom:4.5px solid transparent;margin-left:2px}
-.meta{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
-.meta h3{font-size:22px;font-weight:600}
-.meta p{color:var(--mut);font-size:15px}
-.stats{display:flex;gap:18px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
-.stats span b{color:var(--tx);font-weight:500}
-.c-lg{grid-column:span 7}.c-sm{grid-column:span 5}.c-third{grid-column:span 4}
-.series{display:grid;grid-template-columns:1fr 1fr;gap:2px;aspect-ratio:16/9}
-.series img{width:100%;height:100%;object-fit:cover}
-.series img:first-child{grid-row:span 2;object-position:8% 50%}
-.series{grid-template-rows:1fr 1fr}
-
-.subh{grid-column:1/-1;font-size:24px;font-weight:600;margin:34px 0 4px}
-.meta.sm{padding:18px 20px 20px;gap:8px}.meta.sm h3{font-size:19px}.meta.sm p{font-size:14.5px}
-.work .extra{display:none}.work.show-all .extra{display:flex}
-.seemore{grid-column:1/-1;display:flex;justify-content:center;margin-top:10px}.seemore .btn{cursor:pointer;background:none;font-size:15px;padding:13px 24px}.seemore .mono{margin-left:4px}
-.more{grid-column:1/-1;padding:24px 26px;display:flex;gap:16px 30px;align-items:center;flex-wrap:wrap}
-.more h3{font-size:18px;font-weight:600;margin-right:6px}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chip{padding:7px 13px;border-radius:999px;border:1px solid var(--line);font-size:13.5px;color:#cfcac2;white-space:nowrap}
-.chip em{font-style:normal;color:var(--dim);margin-left:6px}
-
-/* community */
-.comm{display:grid;grid-template-columns:1.25fr 1fr;gap:16px}
-.event .shot{aspect-ratio:auto;height:100%;min-height:380px}
-.event{min-height:460px}
-.event .over{position:absolute;inset:auto 0 0 0;padding:28px;background:linear-gradient(transparent,rgba(6,6,8,.92) 55%)}
-.event .over h3{font-size:clamp(24px,2.6vw,32px);font-weight:600;max-width:460px}
-.event .over p{color:#c9c4bc;margin-top:8px;max-width:500px;font-size:15px}
-.roles{padding:8px 26px}
-.role{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:20px 0;border-bottom:1px solid var(--line)}
-.role:last-child{border:0}
-.role h3{font-size:18px;font-weight:600}
-.role .yr{grid-row:span 2;align-self:start;padding-top:3px}
-.role p{color:var(--mut);font-size:14.5px}
-.ring{display:flex;gap:16px;margin-top:16px}
-.kpi{flex:1;padding:22px 24px;border-left:2px solid var(--ember)}
-.kpi svg{flex:none}
-.kpi b{display:block;font:600 26px "Inter Tight",Inter,system-ui,sans-serif;letter-spacing:-.02em}
-.kpi span{color:var(--mut);font-size:14px}
-
-/* builds */
-.builds{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.b{padding:22px;display:flex;flex-direction:column;gap:10px;min-height:190px;transition:border-color .3s}
-.b:hover{border-color:var(--line2)}
-.b .top{display:flex;justify-content:space-between;align-items:center}
-.b h3{font-size:19px;font-weight:600}
-.b p{color:var(--mut);font-size:14.5px}
-.dot{width:8px;height:8px;border-radius:50%;background:var(--grad)}
+/* case study */
+.case{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--soft);border-radius:20px;overflow:hidden}
+.steps{padding:40px 44px;display:grid;gap:0;background:#fff;border:1px solid var(--line);margin:14px;border-radius:14px;align-content:center}
+.steps div{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}.steps div:last-child{border:0}
+.steps b{font:600 15px "Inter Tight",Inter,sans-serif;color:var(--acc)}.steps span{color:var(--ink2);font-size:15.5px}
+.case .body{padding:44px 44px 40px;display:flex;flex-direction:column;gap:16px}
+.case h3{font-size:clamp(24px,2.6vw,32px)}
+.case p{color:var(--ink2)}
+.case .nums{display:flex;gap:34px;margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.case .nums b{display:block;font:600 26px "Inter Tight",Inter,sans-serif}
+.case .nums span{font-size:14px;color:var(--mut)}
+.link{display:inline-flex;align-items:center;gap:6px;font-weight:500;font-size:15px;border-bottom:1.5px solid var(--ink);padding-bottom:2px;width:fit-content}
+.link:hover{color:var(--acc);border-color:var(--acc)}
 
 /* services */
-.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.s{padding:26px;display:flex;flex-direction:column;gap:14px;min-height:250px}
-.s svg{width:34px;height:34px}
-.s h3{font-size:21px;font-weight:600}
-.s p{color:var(--mut);font-size:15px}
+.svc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sv{border:1px solid var(--line);border-radius:16px;padding:26px 24px;transition:border-color .25s,transform .25s,box-shadow .25s;background:#fff}
+.sv:hover{border-color:#d6d3cc;transform:translateY(-3px);box-shadow:0 18px 36px -24px rgba(0,0,0,.25)}
+.sv .ic{width:42px;height:42px;border-radius:11px;background:var(--soft);display:grid;place-items:center;margin-bottom:18px}
+.sv .ic svg{width:22px;height:22px;stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sv h3{font-size:19px;margin-bottom:8px}
+.sv p{color:var(--ink2);font-size:15px}
+
+/* motion */
+.mtop{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:22px}
+.mtop b{font:600 clamp(34px,4vw,48px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:-.03em;color:var(--acc);font-variant-numeric:tabular-nums}
+.mtop span{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.mc{display:block}
+.mc .th{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:#111}
+.mc img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.mc:hover img{transform:scale(1.04)}
+.mc .pl{position:absolute;inset:0;display:grid;place-items:center;opacity:0;transition:opacity .3s;background:rgba(0,0,0,.25)}
+.mc .pl i{width:54px;height:54px;border-radius:50%;background:#fff;display:grid;place-items:center;transform:scale(.85);transition:transform .3s}
+.mc .pl i:after{content:"";border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
+.mc:hover .pl{opacity:1}.mc:hover .pl i{transform:scale(1)}
+.mc h3{font-size:17.5px;margin-top:14px}
+.mc .meta{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--mut);margin-top:4px}
+.mc .meta span:last-child{white-space:nowrap;color:var(--ink2);font-variant-numeric:tabular-nums}
+.more-wrap{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s cubic-bezier(.2,.7,.2,1)}
+.more-wrap.open{grid-template-rows:1fr}
+.more-wrap>div{overflow:hidden}
+.more-wrap .grid{padding-top:30px}
+.seemore{display:flex;justify-content:center;margin-top:34px}
+.seemore .btn svg{transition:transform .3s}.seemore .btn[aria-expanded=true] svg{transform:rotate(180deg)}
+
+/* builds */
+.builds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;border-top:1px solid var(--line)}
+.bd{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:22px 0;border-bottom:1px solid var(--line)}
+.bd h3{font-size:18px}
+.bd p{grid-column:1/-1;color:var(--ink2);font-size:15px}
+.bd .ch{font-size:13px;color:var(--mut);white-space:nowrap;padding-top:3px}
 
 /* contact */
-.contact{margin:120px 0 40px;padding:70px 56px;position:relative;overflow:hidden}
-.contact:before{content:"";position:absolute;right:-180px;top:-200px;width:560px;height:560px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,54,.28),transparent 65%);filter:blur(30px)}
-.contact h2{font-size:clamp(36px,5vw,68px);font-weight:600;max-width:760px;position:relative}
-.contact p{color:var(--mut);margin-top:18px;max-width:520px;position:relative}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;position:relative}
-footer{padding:0 0 40px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.contact{margin:110px 0 0;background:var(--ink);color:#fff;border-radius:22px;padding:64px 56px;display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:end;position:relative;overflow:hidden}
+.contact:before{content:"";position:absolute;right:-120px;top:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,122,69,.35),transparent 65%)}
+.contact h2{font-size:clamp(32px,4vw,50px);position:relative}
+.contact p{color:#bdbab3;margin-top:14px;max-width:460px;position:relative}
+.contact .acts{display:flex;flex-direction:column;gap:10px;position:relative}
+.contact .btn.p{background:#fff;color:var(--ink);justify-content:center}
+.contact .btn.s{background:transparent;color:#fff;border-color:#3a3936;justify-content:center}
+.contact .btn.s:hover{background:#1f1f1e}
+footer{padding:34px 0 40px;color:var(--mut);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
-.rv{opacity:0;transform:translateY(22px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+/* reveal */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 
-@media (max-width:1080px){
-  .c-lg,.c-sm{grid-column:span 12}.c-third{grid-column:span 6}
-  .builds,.svc{grid-template-columns:repeat(2,1fr)}
-  .comm{grid-template-columns:1fr}
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr;gap:44px;padding-top:48px}
+  .photo{max-width:620px}
+  .svc{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .role{grid-template-columns:1fr 1.2fr;gap:12px 28px}.role .when{grid-column:1/-1;padding:0}
+  .case{grid-template-columns:1fr}
+  .contact{grid-template-columns:1fr}
+  .nav a.l.x{display:none}
 }
-@media (max-width:860px){.nav a.l.x{display:none}}
-@media (max-width:640px){
-  .wrap{padding:0 18px}
-  .nav{width:calc(100% - 24px);padding-left:14px}
+@media (max-width:720px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+  .sh{grid-template-columns:1fr;gap:14px}.sh p{justify-self:start}
+  .builds{grid-template-columns:1fr}
   .nav a.l{display:none}
-  .c-third{grid-column:span 12}
-  .builds,.svc{grid-template-columns:1fr}
-  .ring{flex-direction:column}
-  .contact{padding:44px 24px}
-  .stage{height:180px}
-  .sec{padding-top:90px}
-  .hero{padding-top:104px}.hero-txt{align-self:start;padding-top:8px}
-  .event .shot{min-height:300px}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .grid,.svc{grid-template-columns:1fr}
+  .role{grid-template-columns:1fr}
+  .photo figcaption{left:12px;bottom:12px}
+  .case .body{padding:30px 24px}.steps{padding:16px 20px;margin:10px}.steps div{grid-template-columns:1fr;gap:4px}
+  .contact{padding:44px 26px;border-radius:18px}
+  section.s{padding-top:80px}
+  .stat{padding:22px 14px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="g1"><stop stop-color="#ff5a36"/><stop offset="1" stop-color="#ffb067"/></linearGradient></defs></svg>
-<div class="glow"></div><div class="grain"></div>
-
-<nav><div class="nav">
-  <a href="#top" class="logo"><i></i>Truth</a>
-  <a class="l" href="#work">Work</a>
-  <a class="l" href="#community">Community</a>
-  <a class="l x" href="#builds">Builds</a>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#top"><i></i>Truth</a>
+  <a class="l" href="#experience">Experience</a>
   <a class="l x" href="#services">Services</a>
+  <a class="l" href="#content">Content</a>
+  <a class="l x" href="#builds">Builds</a>
   <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">DM on X</a>
-</div></nav>
+</div></header>
 
 <main id="top">
-<header class="wrap hero">
-  <div class="hero-txt">
-    <p class="mono" style="margin-bottom:22px">Truth · Based in Africa</p>
-    <h1>I help Web3 projects get noticed and keep the people who show up.</h1>
-    <p class="sub">Community strategist, growth lead and motion designer. I run campaigns, build communities that stay active, and make explainer videos that make a product easy to get.</p>
-    <div class="cta">
-      <a class="btn p" href="#work">See the work</a>
-      <a class="btn g" href="https://x.com/heistruthX" target="_blank" rel="noopener">DM on X</a>
+<div class="wrap">
+  <section class="hero">
+    <div class="rv">
+      <span class="avail"><i></i>Open to new projects</span>
+      <h1>Web3 community strategist. I build communities that stay active.</h1>
+      <p class="lead">I plan and run communities, campaigns and events for Web3 teams, and I make the content that helps people understand the product. Based in Africa, working with teams anywhere.</p>
+      <div class="cta">
+        <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">Work with me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a class="btn s" href="#experience">See my experience</a>
+      </div>
     </div>
-    <div class="facts mono">
-      <span><b>38.4K</b> views on my motion work</span>
-      <span><b>6.5K</b> followers on X</span>
-      <span><b>8.9K</b> views on the first Sign event in Nigeria</span>
-      <span><b>Growth</b> at IAS</span>
-      <span><b>SMM</b> at InsideTheHive</span>
+    <div class="photo rv">
+      <figure><img src="img/sign-owerri.webp" alt="Sign community event in Owerri, Imo State"></figure>
+      <figcaption><b>The first Sign event in Nigeria</b><span class="mut">Owerri, April 2025. Co-organised by me.</span></figcaption>
     </div>
-  </div>
-  <div class="stage" aria-hidden="true">
-    <canvas id="net"></canvas>
-  </div>
-</header>
+  </section>
 
-<section id="work" class="wrap sec">
-  <div class="head rv">
-    <div><h2>Motion work</h2><p style="margin-top:14px">Explainers, launch films and brand pieces, made for projects and my own builds. Every view count is from the live post.</p></div>
-    <div class="total"><b>38,389</b><span>total views across 16 motion pieces on X</span></div>
+  <div class="stats rv">
+    <div class="stat"><b data-n="4">0</b><span>Web3 teams I have worked with on community and growth</span></div>
+    <div class="stat"><b data-n="8.9" data-s="K">0</b><span>views on the Sign Nigeria event post</span></div>
+    <div class="stat"><b data-n="6.5" data-s="K">0</b><span>followers on X</span></div>
+    <div class="stat"><b data-n="38.4" data-s="K">0</b><span>views on the content I made for projects</span></div>
   </div>
-  <div class="work">
-    <a class="glass card c-lg rv" href="https://x.com/heistruthX/status/2110376044419031508" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/velo.webp" alt="Velo x Zebec Cards motion piece" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta">
-        <p class="mono">Paid partnership · Velo x Zebec creator bounty · Oct 2026</p>
-        <h3>Velo x Zebec Cards</h3>
-        <p>A motion piece on spending crypto with Zebec Cards, made for the #VeloxZebecCreatorBounty.</p>
-        <div class="stats mono"><span><b>6,798</b> views</span><span><b>149</b> likes</span><span><b>37</b> reposts</span><span><b>20</b> bookmarks</span></div>
+
+  <section class="s" id="experience">
+    <div class="sh rv"><div><span class="lbl">Experience</span><h2>Where I have done the work</h2></div><p>From running a country community for Sign to growth for a prediction markets team, here is what I did in each role.</p></div>
+    <div class="exp">
+      <div class="role rv">
+        <div class="when">2026 to now</div>
+        <div><h3>Growth Strategist</h3><div class="org">IAS (@itsAllStrategy_), prediction markets</div><span class="tag now">Current</span></div>
+        <ul><li>Plan growth for a prediction markets project, from campaigns to community activity.</li><li>Find and bring in the users and creators who actually trade.</li></ul>
       </div>
-    </a>
-    <a class="glass card c-sm rv" href="https://x.com/heistruthX/status/2120879650771804236" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/claude-fold.webp" alt="A random fold motion piece" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta">
-        <p class="mono">Self-initiated · Nov 2026</p>
-        <h3>A random fold</h3>
-        <p>A paper-fold study made with Claude and rendered to video. 78 people replied to say what they thought.</p>
-        <div class="stats mono"><span><b>2,374</b> views</span><span><b>127</b> likes</span><span><b>78</b> replies</span></div>
+      <div class="role rv">
+        <div class="when">2026 to now</div>
+        <div><h3>Social Media Manager</h3><div class="org">InsideTheHive (@InsideDHive)</div><span class="tag now">Current</span></div>
+        <ul><li>Run the brand's X account and daily content.</li><li>Covered Token2049 Singapore for the community.</li><li>Ran an eFootball tournament with 32 players, including Nigeria's EAFCON representative.</li></ul>
       </div>
-    </a>
-    <a class="glass card c-lg rv" href="https://x.com/heistruthX/status/2115435920828563699" target="_blank" rel="noopener">
-      <div class="series"><img src="img/stark-table.webp" alt="Starknet component status table" loading="lazy"><img src="img/stark-quote.webp" alt="Quantum ready, which parts?" loading="lazy"><img src="img/stark-lock.webp" alt="Lock built from a curve" loading="lazy"></div>
-      <div class="meta">
-        <p class="mono">Starknet · 5-part series · Oct to Nov 2026</p>
-        <h3>Is Starknet quantum-ready? Which parts?</h3>
-        <p>A series that breaks Starknet's post-quantum story into what is live, what is demonstrated and what still depends on Ethereum. Covers STARK proofs, crypto agility and programmable accounts.</p>
-        <div class="stats mono"><span><b>5,729</b> views across 5 posts</span><span><b>1,362</b> on part one</span></div>
+      <div class="role rv">
+        <div class="when">2024 to 2025</div>
+        <div><h3>Head of Community, Sign Nigeria</h3><div class="org">Sign / EthSign</div></div>
+        <ul><li>Built and led the Sign community in Nigeria.</li><li>Ran Orange Hour, SignAcademyHQ and Sign Got Talent.</li><li>Co-organised the first Sign event in Nigeria, in Owerri.</li></ul>
       </div>
-    </a>
-    <div class="glass card c-sm rv" style="padding:26px;justify-content:space-between;gap:22px">
-      <div>
-        <p class="mono">How I make them</p>
-        <h3 style="font-size:24px;margin-top:10px">Script, voice, motion, render</h3>
-        <p style="color:var(--mut);margin-top:12px;font-size:15px">I write the script from the project's own docs, record the voice with ElevenLabs, build the motion in code with Claude and render to MP4. Colours come from the brand's real palette, and no two pieces share a template.</p>
-      </div>
-      <div class="chips"><span class="chip">16:9 by default</span><span class="chip">ElevenLabs voice</span><span class="chip">Brand palette</span><span class="chip">MP4 delivery</span></div>
-    </div>
-<h3 class="subh rv">More motion pieces</h3>
-    <a class="glass card c-third rv" href="https://x.com/heistruthX/status/2112410118013034537" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/spenda.webp" alt="Spenda 2.0" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Spenda · Oct 2026</p><h3>Spenda 2.0</h3><p>Sending USDT and USDC straight from a Naira balance, without begging a P2P vendor.</p><div class="stats mono"><span><b>4,534</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv" href="https://x.com/heistruthX/status/2119656226984186025" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/ratcatcher.webp" alt="Ratcatcher" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Nous Research · Hermes hackathon · Nov 2026</p><h3>Ratcatcher</h3><p>A launch film for my Telegram anti-scam plugin, told through a real fake-airdrop story.</p><div class="stats mono"><span><b>3,978</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv" href="https://x.com/heistruthX/status/2116137618635366888" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/dope.webp" alt="DOPE affiliate program" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">DOPE · #DopeAI contest · Oct 2026</p><h3>DOPE affiliate program</h3><p>How the affiliate payout works, the formula and the rules, in one video.</p><div class="stats mono"><span><b>1,709</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2121968547152982031" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/gta.webp" alt="Palm Haven, a GTA-style film" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Self-initiated · Nov 2026</p><h3>Palm Haven, a GTA-style film</h3><p>A 30 second open-world trailer built from one prompt with Claude Opus 5.5.</p><div class="stats mono"><span><b>1,678</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2113133496336060786" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/primus.webp" alt="Primus" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Primus Labs · creator campaign · Oct 2026</p><h3>Primus</h3><p>Why you should prove a claim without handing over your data, explained with zkTLS and FHE.</p><div class="stats mono"><span><b>1,633</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2120018615541907615" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/kol.webp" alt="KOL Escrow" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">NEAR hackathon · Nov 2026</p><h3>KOL Escrow</h3><p>A 2.5 minute film on how escrow takes the trust problem out of KOL deals.</p><div class="stats mono"><span><b>1,552</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2112171012024307750" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/tori.webp" alt="Tori Finance" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Tori Finance · affiliate · Oct 2026</p><h3>Tori Finance</h3><p>Idle stablecoins to trUSD to strUSD, and the yield in between.</p><div class="stats mono"><span><b>1,482</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2114319060611506669" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/cliprally.webp" alt="ClipRally outro" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">ClipRally · outro contest · Oct 2026</p><h3>ClipRally outro</h3><p>A 5 second outro made to play at the end of every ClipRally clip.</p><div class="stats mono"><span><b>1,335</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2117119518195462274" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/traction.webp" alt="Traction Check" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Celo · Agents on Open Rails · Nov 2026</p><h3>Traction Check</h3><p>A film for my agent that checks if a project's hype is real or farmed.</p><div class="stats mono"><span><b>1,324</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2122369648205443171" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/outlaw.webp" alt="Outlaw GT teardown" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Self-initiated · Nov 2026</p><h3>Outlaw GT teardown</h3><p>A car teardown sequence, rebuilt with Claude from a reference I liked.</p><div class="stats mono"><span><b>1,276</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2107414380078153920" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/opus.webp" alt="Claude Opus 5.5 intro" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Spec · Oct 2026</p><h3>Claude Opus 5.5 intro</h3><p>A launch-style intro for Claude Opus 5.5.</p><div class="stats mono"><span><b>1,205</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2122555328923636058" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/lastlight.webp" alt="Last Light" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">QoreChain · Build Before Q-Day · Nov 2026</p><h3>Last Light</h3><p>A crypto inheritance vault, opened with the story of a miner whose coins were lost for good.</p><div class="stats mono"><span><b>1,104</b> views</span></div></div>
-    </a>
-    <a class="glass card c-third rv extra" href="https://x.com/heistruthX/status/2123642492952420778" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/yeti.webp" alt="Yeti Scout" loading="lazy"><span class="play"><i></i>Watch on X</span></div>
-      <div class="meta sm"><p class="mono">Lofi the Yeti · CLAY Hackathon III · Nov 2026</p><h3>Yeti Scout</h3><p>Volume on Sui can be farmed. A film for the tool that scores who is really trading.</p><div class="stats mono"><span><b>678</b> views</span></div></div>
-    </a>
-    <div class="glass more rv extra">
-      <h3>Also made, not posted yet</h3>
-      <div class="chips">
-        <span class="chip">Tippikl <em>60s explainer</em></span>
-        <span class="chip">Monica <em>contest</em></span>
-        <span class="chip">Vega <em>pitch piece</em></span>
-        <span class="chip">Netflix <em>spec</em></span>
+      <div class="role rv">
+        <div class="when">2024 to 2025</div>
+        <div><h3>Ambassador</h3><div class="org">Glider</div></div>
+        <ul><li>Created content and supported the community as an ambassador.</li></ul>
       </div>
     </div>
-  
-    <div class="seemore"><button id="seeMore" class="btn g" type="button" aria-expanded="false">See more work <span class="mono">(10 more)</span></button></div>
-  </div>
-</section>
+  </section>
 
-<section id="community" class="wrap sec">
-  <div class="head rv">
-    <h2>Community and growth</h2>
-    <p>I have led communities on the ground and online, from a Sign meetup in Owerri to growth for a prediction market team.</p>
-  </div>
-  <div class="comm">
-    <a class="glass card event rv" href="https://x.com/heistruthX/status/1910954814789271841" target="_blank" rel="noopener">
-      <div class="shot"><img src="img/sign-owerri.webp" alt="Sign community event in Owerri, Imo State" loading="lazy"></div>
-      <div class="over">
-        <p class="mono" style="color:#d8d2c8">Owerri, Imo State · Apr 2025</p>
-        <h3>The first Sign event in Nigeria</h3>
-        <p>Co-organised with @FransTp0 and a team of volunteers. Speakers, a panel and a karaoke session that people still bring up.</p>
-        <div class="stats mono" style="margin-top:14px"><span><b>8,903</b> views</span><span><b>205</b> likes</span></div>
+  <section class="s">
+    <div class="case rv">
+      <div class="steps">
+        <div><b>Team</b><span>Co-organised with @FransTp0 and a group of volunteers.</span></div>
+        <div><b>Stage</b><span>Speakers and a panel, with an anchor to keep the day moving.</span></div>
+        <div><b>Close</b><span>A karaoke session that kept people around after the talks.</span></div>
+        <div><b>After</b><span>Shared the day on X, where the post reached 8.9K views.</span></div>
       </div>
-    </a>
-    <div class="glass roles rv">
-      <div class="role"><h3>Growth Strategist, IAS</h3><span class="mono yr">2026</span><p>Growth for @itsAllStrategy_, a prediction markets project.</p></div>
-      <div class="role"><h3>Social Media Manager, InsideTheHive</h3><span class="mono yr">2026</span><p>Runs @InsideDHive. Covered Token2049 Singapore and ran an eFootball tournament with 32 players.</p></div>
-      <div class="role"><h3>Head of Community, Sign Nigeria</h3><span class="mono yr">2024 to 2025</span><p>Built Sign Nigeria. Ran Orange Hour, SignAcademyHQ and Sign Got Talent.</p></div>
-      <div class="role"><h3>Ambassador, Glider</h3><span class="mono yr">2024 to 2025</span><p>Content and community for Glider.</p></div>
-      <div class="role"><h3>The Curiosity Lab</h3><span class="mono yr">YouTube</span><p>My own channel on wealth stories, survival and social commentary.</p></div>
+      <div class="body">
+        <span class="lbl" style="margin:0">Case study</span>
+        <h3>Taking Sign from online to in person in Nigeria</h3>
+        <p>Sign had a community in Nigeria online, but no event on the ground. I helped change that by co-organising the first Sign event in the country, in Owerri.</p>
+        <p>The aim was simple: turn people who knew Sign online into people who show up for it.</p>
+        <div class="nums"><div><b>8,903</b><span>views</span></div><div><b>205</b><span>likes</span></div><div><b>1st</b><span>Sign event in Nigeria</span></div></div>
+        <a class="link" href="https://x.com/heistruthX/status/1910954814789271841" target="_blank" rel="noopener">See the post on X</a>
+      </div>
     </div>
-  </div>
-  <div class="ring">
-    <div class="glass kpi rv"><div><b>154.9K</b><span>posts on X since July 2024</span></div></div>
-    <div class="glass kpi rv"><div><b>38.4K</b><span>views across the motion work shown here</span></div></div>
-    <div class="glass kpi rv"><div><b>16</b><span>motion pieces live on X</span></div></div>
-  </div>
-</section>
+  </section>
 
-<section id="builds" class="wrap sec">
-  <div class="head rv">
-    <h2>Things I have built</h2>
-    <p>Hackathon entries and tools I made for myself, shipped with Claude as my build partner.</p>
-  </div>
-  <div class="builds">
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">Telegram bot</span></div><h3>Sonar</h3><p>Pings a Telegram chat when new Polymarket and Opinion markets go live. Runs on Railway.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">Nous Hermes</span></div><h3>Ratcatcher</h3><p>A Hermes agent plugin that moderates scam messages in Telegram groups.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">NEAR</span></div><h3>KOL escrow</h3><p>Holds a project's campaign budget and pays creators when the work is delivered.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">Sui</span></div><h3>Yeti Scout</h3><p>Checks whether a project's traction is real before you back it.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">Celo</span></div><h3>Vex</h3><p>An agent entry for Celo's Agents Open for Business hackathon.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">QoreChain</span></div><h3>Last Light</h3><p>A crypto inheritance vault, built for the Build Before Q-Day fest.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">Robinhood Chain</span></div><h3>GARRI app</h3><p>A marketplace wallet for $GARRI on mobile.</p></div>
-    <div class="glass b rv"><div class="top"><span class="dot"></span><span class="mono">Client site</span></div><h3>La Luz Beach Resort</h3><p>Website and booking system, live at booklaluzbeachresort.com.</p></div>
-  </div>
-</section>
-
-<section id="services" class="wrap sec">
-  <div class="head rv">
-    <h2>What I can do for your project</h2>
-    <p>Pick one or combine them. I match the work to where your project is right now.</p>
-  </div>
-  <div class="svc">
-    <div class="glass s rv"><svg viewBox="0 0 34 34" fill="none" stroke="url(#g1)" stroke-width="2"><path d="M5 25l8-8 6 5 10-12"/><path d="M22 10h7v7"/></svg><h3>Campaign activations</h3><p>Plan and run campaigns that bring real users in, from creator bounties to quests and contests.</p></div>
-    <div class="glass s rv"><svg viewBox="0 0 34 34" fill="none" stroke="url(#g1)" stroke-width="2"><rect x="4" y="8" width="26" height="18" rx="4"/><path d="M14 13l6 4-6 4z"/></svg><h3>Motion design</h3><p>Explainers and launch videos in your brand's colours that make the product easy to understand.</p></div>
-    <div class="glass s rv"><svg viewBox="0 0 34 34" fill="none" stroke="url(#g1)" stroke-width="2"><circle cx="12" cy="13" r="4"/><circle cx="23" cy="13" r="4"/><path d="M4 27c1-5 4-7 8-7s7 2 8 7M18 22c1-1 3-2 5-2 4 0 7 2 8 7"/></svg><h3>Community</h3><p>Set up and run a community that stays active, online and in person.</p></div>
-    <div class="glass s rv"><svg viewBox="0 0 34 34" fill="none" stroke="url(#g1)" stroke-width="2"><path d="M6 8h22v14H15l-6 5v-5H6z"/><path d="M12 14h10M12 18h6"/></svg><h3>Organic replies</h3><p>Real replies from verified creators on your posts, so the conversation looks as alive as the project is.</p></div>
-  </div>
-</section>
-
-<section id="contact" class="wrap">
-  <div class="glass contact rv">
-    <h2>Have something worth talking about? Let's make people talk about it.</h2>
-    <p>Based in Africa and working with teams anywhere. The fastest way to reach me is a DM on X.</p>
-    <div class="links">
-      <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">@heistruthX on X</a>
-      <a class="btn g" href="https://www.youtube.com/@heistruthxx" target="_blank" rel="noopener">YouTube</a>
+  <section class="s" id="services">
+    <div class="sh rv"><div><span class="lbl">Services</span><h2>How I can help your project</h2></div><p>Pick one or combine them. I start by looking at where your community is today, then match the work to it.</p></div>
+    <div class="svc">
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 19c.7-3.4 3.1-5 6-5s5.3 1.6 6 5M14.5 14.6c.8-.4 1.6-.6 2.5-.6 2.4 0 4.3 1.3 5 4"/></svg></div><h3>Community</h3><p>Set up and run a community that stays active, online and at events.</p></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 17l5-5 4 3 7-8"/><path d="M15 7h5v5"/></svg></div><h3>Campaign activations</h3><p>Creator bounties, quests and contests that bring real users in.</p></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8 9.5h8M8 12.5h5"/></svg></div><h3>Organic replies</h3><p>Real replies from verified creators, so your posts get real conversation.</p></div>
+      <div class="sv rv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.5 9.5l4 2.5-4 2.5z"/></svg></div><h3>Content and motion</h3><p>Explainer videos in your brand's colours that make the product easy to get.</p></div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <section class="s" id="content">
+    <div class="sh rv"><div><span class="lbl">Content</span><h2>Content I make for projects</h2></div><p>Part of growing a community is helping people understand what they are joining. I write, voice and animate these myself.</p></div>
+    <div class="mtop rv"><b data-n="38389">0</b><span>total views across 16 videos on X</span></div>
+    <div class="grid" id="g1"></div>
+    <div class="more-wrap" id="more"><div><div class="grid" id="g2"></div>
+      <p class="mut" style="margin-top:28px;font-size:15px">Also made, not posted yet: Tippikl explainer, Monica, Vega and a Netflix spec piece.</p></div></div>
+    <div class="seemore"><button class="btn s" id="seeMore" type="button" aria-expanded="false" aria-controls="more"><span>See more work</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6l4 4 4-4"/></svg></button></div>
+  </section>
+
+  <section class="s" id="builds">
+    <div class="sh rv"><div><span class="lbl">Builds</span><h2>Tools I built for communities</h2></div><p>Most of these came from problems I saw while running communities. I build them with Claude as my coding partner.</p></div>
+    <div class="builds">
+      <div class="bd rv"><h3>Ratcatcher</h3><span class="ch">Nous Research hackathon</span><p>A Hermes agent plugin that removes scam messages from Telegram groups while the mods are offline.</p></div>
+      <div class="bd rv"><h3>Traction Check</h3><span class="ch">Celo</span><p>Checks if a project's hype is real or farmed, from its X mentions and onchain activity.</p></div>
+      <div class="bd rv"><h3>KOL Escrow</h3><span class="ch">NEAR</span><p>Holds a campaign budget and pays the KOL only when the post is delivered and stays up.</p></div>
+      <div class="bd rv"><h3>Yeti Scout</h3><span class="ch">Sui</span><p>Scores a Sui token out of 100 from real swaps and real conversation.</p></div>
+      <div class="bd rv"><h3>Sonar</h3><span class="ch">Telegram bot</span><p>Alerts a chat when new Polymarket and Opinion markets go live.</p></div>
+      <div class="bd rv"><h3>Last Light</h3><span class="ch">QoreChain</span><p>A crypto inheritance vault, so your keys reach the right person if you are gone.</p></div>
+    </div>
+  </section>
+
+  <section class="contact rv" id="contact">
+    <div><h2>Let's grow your community.</h2><p>Tell me what you are building and where your community is today. The fastest way to reach me is a DM on X.</p></div>
+    <div class="acts">
+      <a class="btn p" href="https://x.com/heistruthX" target="_blank" rel="noopener">DM @heistruthX</a>
+      <a class="btn s" href="https://www.youtube.com/@heistruthxx" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </section>
+</div>
 </main>
-
-<footer><div class="wrap mono"><span>Truth</span><span>2026</span></div></footer>
+<footer><div class="wrap"><span>Truth · Web3 community strategist</span><span>2026</span></div></footer>
 
 <script>
-// hero canvas: scattered signals (posts, replies, people) get pulled into a core, which pulses when enough arrive
-(() => {
-  const cv = document.getElementById('net'), cx = cv.getContext('2d');
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let W, H, dpr, core, pts = [], rings = [], charge = 0;
-  function size(){
-    dpr = Math.min(devicePixelRatio || 1, 2);
-    W = cv.clientWidth; H = cv.clientHeight;
-    cv.width = W * dpr; cv.height = H * dpr; cx.setTransform(dpr,0,0,dpr,0,0);
-    core = { x: W * (W < 640 ? .5 : .72), y: H * .52 };
-    pts = Array.from({ length: Math.round(W / 14) }, spawn);
-  }
-  function spawn(){
-    return { x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .25, vy: (Math.random() - .5) * .25,
-      r: Math.random() * 1.6 + .6, pull: 0, a: Math.random() * .5 + .25 };
-  }
-  function frame(){
-    cx.clearRect(0, 0, W, H);
-    // core glow
-    const g = cx.createRadialGradient(core.x, core.y, 0, core.x, core.y, 90);
-    g.addColorStop(0, `rgba(255,120,70,${.35 + charge * .4})`); g.addColorStop(1, 'rgba(255,90,54,0)');
-    cx.fillStyle = g; cx.beginPath(); cx.arc(core.x, core.y, 90, 0, 7); cx.fill();
-    cx.fillStyle = '#ffd9bf'; cx.beginPath(); cx.arc(core.x, core.y, 4 + charge * 3, 0, 7); cx.fill();
-    for (const p of pts) {
-      if (!p.pull && Math.random() < .0025) p.pull = .0008 + Math.random() * .001;
-      const dx = core.x - p.x, dy = core.y - p.y, d = Math.hypot(dx, dy);
-      if (p.pull) { p.vx += dx * p.pull; p.vy += dy * p.pull; p.vx *= .97; p.vy *= .97;
-        cx.strokeStyle = `rgba(255,140,90,${Math.min(.25, 30 / d)})`; cx.lineWidth = .6;
-        cx.beginPath(); cx.moveTo(p.x, p.y); cx.lineTo(p.x - p.vx * 8, p.y - p.vy * 8); cx.stroke(); }
-      p.x += p.vx; p.y += p.vy;
-      if (p.pull && d < 8) { charge = Math.min(1, charge + .12); Object.assign(p, spawn()); if (Math.random() < .5) p.x = Math.random() < .5 ? 0 : W; }
-      if (p.x < -10 || p.x > W + 10 || p.y < -10 || p.y > H + 10) Object.assign(p, spawn());
-      cx.fillStyle = p.pull ? `rgba(255,176,103,${p.a + .3})` : `rgba(242,239,233,${p.a * .6})`;
-      cx.beginPath(); cx.arc(p.x, p.y, p.r, 0, 7); cx.fill();
-    }
-    if (charge >= 1) { rings.push({ r: 6, a: .7 }); charge = 0; }
-    charge *= .999;
-    rings = rings.filter(r => r.a > .01);
-    for (const r of rings) { r.r += 1.6; r.a *= .965; cx.strokeStyle = `rgba(255,150,100,${r.a})`; cx.lineWidth = 1.2;
-      cx.beginPath(); cx.arc(core.x, core.y, r.r, 0, 7); cx.stroke(); }
-    if (!reduce) requestAnimationFrame(frame);
-  }
-  size(); addEventListener('resize', size); frame();
-})();
+{
+const W = [
+ ['velo','2110376044419031508','Velo x Zebec Cards','Paid partnership',6798],
+ ['spenda','2112410118013034537','Spenda 2.0','Spenda',4534],
+ ['ratcatcher','2119656226984186025','Ratcatcher launch film','Nous Research',3978],
+ ['stark-quote','2115435920828563699','Starknet quantum series','Starknet, 5 parts',5729],
+ ['claude-fold','2120879650771804236','A random fold','Self-initiated',2374],
+ ['dope','2116137618635366888','DOPE affiliate program','DOPE contest',1709],
+ ['gta','2121968547152982031','Palm Haven, a GTA-style film','Self-initiated',1678],
+ ['primus','2113133496336060786','Primus','Creator campaign',1633],
+ ['kol','2120018615541907615','KOL Escrow','NEAR hackathon',1552],
+ ['tori','2112171012024307750','Tori Finance','Affiliate',1482],
+ ['cliprally','2114319060611506669','ClipRally outro','Outro contest',1335],
+ ['traction','2117119518195462274','Traction Check','Celo hackathon',1324],
+ ['outlaw','2122369648205443171','Outlaw GT teardown','Self-initiated',1276],
+ ['opus','2107414380078153920','Claude Opus 5.5 intro','Spec',1205],
+ ['lastlight','2122555328923636058','Last Light','QoreChain',1104],
+ ['yeti','2123642492952420778','Yeti Scout','CLAY Hackathon III',678]
+];
+const card = ([k, id, t, m, v]) => `<a class="mc rv" href="https://x.com/heistruthX/status/${id}" target="_blank" rel="noopener">
+  <div class="th"><img src="img/${k}.webp" alt="${t}" loading="lazy"><span class="pl"><i></i></span></div>
+  <h3>${t}</h3><div class="meta"><span>${m}</span><span>${v.toLocaleString('en-US')} views</span></div></a>`;
+document.getElementById('g1').innerHTML = W.slice(0, 3).map(card).join('');
+document.getElementById('g2').innerHTML = W.slice(3).map(card).join('');
 
-// reveal on scroll + rings fill when seen
+const fmt = (el, x) => { const s = el.dataset.s || '', n = +el.dataset.n; el.textContent = (n % 1 ? x.toFixed(1) : Math.round(x).toLocaleString('en-US')) + s; };
+const count = el => { const n = +el.dataset.n, t0 = performance.now(), d = 1300;
+  const step = t => { const p = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - p, 3); fmt(el, n * e); if (p < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step); };
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const io = new IntersectionObserver(es => es.forEach(e => {
   if (!e.isIntersecting) return;
   e.target.classList.add('in');
-  e.target.querySelectorAll('.arc').forEach(a => {
-    a.style.transition = 'stroke-dashoffset 1.6s cubic-bezier(.2,.7,.2,1)';
-    a.style.strokeDashoffset = 138.2 * (1 - parseFloat(a.dataset.to));
-  });
+  e.target.querySelectorAll('[data-n]').forEach(n => reduce ? fmt(n, +n.dataset.n) : count(n));
   io.unobserve(e.target);
-}), { threshold: .15 });
+}), { threshold: .12 });
 document.querySelectorAll('.rv').forEach(el => io.observe(el));
-{ const b = document.getElementById('seeMore'), w = document.querySelector('.work');
-  b.addEventListener('click', () => {
-    const open = w.classList.toggle('show-all');
-    b.setAttribute('aria-expanded', open);
-    b.innerHTML = open ? 'Show less' : 'See more work <span class="mono">(10 more)</span>';
-    w.querySelectorAll('.extra').forEach(e => e.classList.add('in'));
-    if (!open) document.getElementById('work').scrollIntoView();
-  });
+
+const b = document.getElementById('seeMore'), m = document.getElementById('more');
+b.addEventListener('click', () => {
+  const open = m.classList.toggle('open');
+  b.setAttribute('aria-expanded', open);
+  b.querySelector('span').textContent = open ? 'Show less' : 'See more work';
+  m.querySelectorAll('.rv').forEach(e => e.classList.add('in'));
+  if (!open) document.getElementById('content').scrollIntoView();
+});
+
+const hd = document.querySelector('header.top');
+const onScroll = () => hd.classList.toggle('scrolled', scrollY > 8);
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+const links = [...document.querySelectorAll('.nav a.l')];
+const spy = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) links.forEach(l => l.classList.toggle('on', l.getAttribute('href') === '#' + e.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+['experience','services','content','builds'].forEach(id => spy.observe(document.getElementById(id)));
 }
 </script>
 </body>
